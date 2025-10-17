@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Playwrite+DE+SAS:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  background-color: beige;
+}
+
+div.hero {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  background-image: url("./images/background.avif");
+  background-size: 100vh;
+  height: 100vh;
+  font-family: "Roboto";
+}
+
+img.logo {
+  height: 150px;
+}
+
+div.logo {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 300px;
+  padding-left: 100px;
+  padding-right: 100px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  font-family: "Playwrite DE SAS";
+}
+
+.logo > span {
+  font-size: 5rem;
+  color: white;
+  margin-left: 10px;
+}
+
+div.credit {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+  color: white;
+}
+
+div.right_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: "Roboto";
+  margin-top: 150px;
+  margin-bottom: 150px;
+}
+
+div.text {
+  font-size: 1.5rem;
+  margin-top: 20px;
+}
+
+div.text_container {
+  margin-top: 30px;
+  margin-left: 50px;
+  margin-right: 200px;
+}
+
+button {
+  padding: 10px;
+  width: 250px;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: darkgreen;
+  color: white;
+}
+
+button:hover {
+  box-shadow: 5px 3px 5px gray;
+}
+
+div.form_container {
+  padding-left: 50px;
+  padding-top: 30px;
+  background-color: white;
+  box-shadow: 0px 5px 5px gray;
+}
+
+span.text {
+  font-size: 1.5rem;
+}
+
+div.button_container {
+  display: flex;
+  flex-direction: column;
+  margin-left: 50px;
+}
+
+div.input_container {
+  display: flex;
+  flex-direction: column;
+}
+
+div.input_container_one {
+  display: flex;
+  margin-bottom: 30px;
+}
+
+input {
+  padding: 5px;
+  margin-right: 50px;
+  width: 200px;
+}
+
+input:focus {
+  border: blue;
+  box-shadow: 5px 3px 5px gray;
+}
+
+label {
+  font-size: 0.8rem;
+  margin-top: 20px;
+}
